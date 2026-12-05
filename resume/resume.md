@@ -24,23 +24,23 @@ Quantitative researcher with expertise in machine learning, analytics, and appli
   
 ### Education  
   
-**Master's of Information Technology (Data Analytics)**  
+**Master of Information Technology (Data Analytics)**  
 *Deakin Universiry, Melbourne, Australia* | Jul 2018 - Jun 2020  
   
-**Bachelor's of Computer Applications**  
+**Bachelor of Computer Applications**  
 *The Maharaja Sayajirao University of Baroda, Vadodara, India* | Jun 2010 - May 2013  
   
 ### Work Experience  
   
-**Independent Health & Life Insurance Consultant**  
-*ICICI Lombard, Axis Max Life Insurance, and Mutual Fund Distribution (NISM certified)* | Feb 2025 - Present
+**Independent Insurance & Investment Consultant**  
+*Self-employed* | Mar 2025 - Present  
 <br>
   
 **Operations Lead (Duty Manager)**  
-*Woolworths Group* | Feb 2020 - Feb 2025
+*Woolworths Group* | Feb 2020 - Feb 2025  
 <br>
   
 **Market Research Analyst**  
-*Tata Consultancy Services (TCS)* | May 2015 - Jun 2018
+*Tata Consultancy Services (TCS)* | May 2015 - Jun 2018  
 <br>
   
