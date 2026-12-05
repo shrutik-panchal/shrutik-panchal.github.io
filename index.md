@@ -5,7 +5,7 @@ permalink: /
 ---
 <style>
   p {
-      margin-bottom: 1.5em;
+      margin-bottom: 1em;
       text-align: justify;
       hyphens: auto;
   }
