@@ -19,7 +19,7 @@ Quantitative researcher with expertise in machine learning, analytics, and appli
   
 - *Oracle AI Vector Search Professional, Oracle University, Oct 2025*  
 - *Oracle Cloud Infrastructure (OCI) Generative AI Professional, Oracle University, Oct 2025*  
-- *Mutual Fund Distributor, NISM (Series V-A) | May 2026*  
+- *Mutual Fund Distributor, NISM (Series V-A), May 2026*  
 <br>
   
 ### Education  
