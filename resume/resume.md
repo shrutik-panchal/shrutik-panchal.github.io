@@ -34,13 +34,10 @@ Quantitative researcher with expertise in machine learning, analytics, and appli
   
 **Independent Insurance & Investment Consultant**  
 *Self-employed* | Mar 2025 - Present  
-<br>
   
 **Operations Lead (Duty Manager)**  
 *Woolworths Group* | Feb 2020 - Feb 2025  
-<br>
   
 **Market Research Analyst**  
 *Tata Consultancy Services (TCS)* | May 2015 - Jun 2018  
-<br>
   
